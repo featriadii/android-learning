@@ -5,11 +5,14 @@ import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.TextView;
 
 public class MainActivity extends AppCompatActivity {
-    private Button myButton = null;
-    private TextView showText = null;
+    private Button myButton;
+    private TextView showText;
+    private EditText enterName;
+
     private int cek = 0;
 
     @Override
@@ -18,23 +21,18 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         myButton = findViewById(R.id.button);
+        enterName = findViewById(R.id.editText);
+
         myButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                if(cek == 0){
-                    showText.setText("Tapi Bohong!");
-                    cek++;
-                }
-                else{
-                    showText.setText("Saya jujur!");
-                    cek--;
-                }
 
+                String name = enterName.getText().toString();
+
+                showText.setText("Halo " + name);
             }
         });
 
         showText = findViewById(R.id.textView);
-
-        showText.setText("Saya jujur!");
     }
 }
