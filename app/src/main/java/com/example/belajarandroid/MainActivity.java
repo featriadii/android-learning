@@ -29,7 +29,7 @@ public class MainActivity extends AppCompatActivity {
 
                 String name = enterName.getText().toString();
 
-                showText.setText("Halo " + name);
+                showText.setText(name + " telah ditambahkan");
             }
         });
 
