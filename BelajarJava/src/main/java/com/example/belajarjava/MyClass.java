@@ -16,9 +16,14 @@ public class MyClass {
         System.out.println("My name is " + name + " and i'm " + age + " years old.");
         System.out.println("Hey i am a programmer!"); */
 
-        int a = 12;
-        int b = 12;
+        double a = 12;
+        double b = 12;
 
-        int total = b + a;
+        // substract and addition
+        double total = (b / a); //casting
+
+        System.out.println("The total is " + total);
+
+
     }
 }
